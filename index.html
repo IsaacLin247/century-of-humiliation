@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Century of Humiliation</title>
+<meta name="claude:search" content="A minimal, editorial website presenting a ranked listicle of seven events from China's Century of Humiliation, from the First Opium War to the Second World War. Readers scan a timeline of when each event happened, switch between ranked and chronological order, and read each event's summary and ranking rationale beside a historical image. It looks like a clean modern long-read with serif headlines on white and a single red accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600&text=%C2%B7%E4%B8%80%E4%B9%89%E4%BA%89%E4%BA%8C%E4%BA%94%E4%BA%AC%E5%8A%A8%E5%8D%81%E5%8D%88%E5%8D%97%E5%92%8C%E5%9B%9B%E5%9B%A2%E5%9B%BD%E5%A4%A7%E5%A4%A9%E5%A4%AA%E5%B1%A0%E5%B9%B3%E5%B9%B4%E6%88%98%E6%9D%80%E6%9D%A1%E6%AC%A1%E7%89%87%E7%94%B2%E7%99%BE%E7%AC%AC%E8%80%BB%E8%BF%90%E9%B8%A6&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbfa,#0e0e0f);--ink:light-dark(#141414,#ecebe8);--mute:light-dark(#68675f,#9d9c96);
+--line:light-dark(#e6e5e0,#262628);--soft:light-dark(#f2f1ed,#18181a);--red:light-dark(#c4122f,#ff5468);
+--wash:light-dark(#fbebed,#261317);
+--serif:"Instrument Serif",Georgia,"Times New Roman",serif;--sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
+--zh:"Noto Serif SC","Songti SC","STSong","SimSun",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:88px}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+[lang=zh-Hans]{font-family:var(--zh);font-weight:600}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}.scroll a{flex:none}
+
+/* header */
+.top{position:relative;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.top>div{max-width:1240px;margin:auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px 28px}
+@media(min-width:900px){.top{position:sticky;top:0;-webkit-backdrop-filter:saturate(1.4) blur(14px);backdrop-filter:saturate(1.4) blur(14px)}}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:500;letter-spacing:-.01em;white-space:nowrap}
+.seal{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:5px;background:var(--red);color:#fff;font-size:11.5px;line-height:1.05;writing-mode:vertical-rl;letter-spacing:.04em}
+.chips{display:flex;gap:4px;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.chips a{text-decoration:none;color:var(--mute);font-size:14px;padding:10px 11px;border-radius:99px;white-space:nowrap;transition:color .2s,background .2s}
+.chips a:hover{color:var(--ink);background:var(--soft)}
+.chips a.on{color:var(--ink);background:var(--soft)}
+.seg{display:flex;padding:3px;border-radius:99px;background:var(--soft);border:1px solid var(--line)}
+.seg button{font:500 14px var(--sans);color:var(--mute);background:none;border:0;border-radius:99px;padding:0 14px;min-height:38px;cursor:pointer;transition:color .2s,background .2s}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgb(0 0 0/.08),0 0 0 1px var(--line)}
+@media(max-width:899px){.top>div{grid-template-columns:minmax(0,1fr) auto}.chips{grid-column:1/-1;grid-row:2;margin-inline:-12px}}
+
+/* hero */
+.hero{padding-bottom:clamp(24px,3vw,40px)}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(32px,6vw,96px);align-items:end}
+.kick{margin:0 0 18px;color:var(--red);font-size:15px;display:flex;gap:10px;align-items:baseline}
+.kick span:last-child{font-family:var(--sans);color:var(--mute);font-weight:400}
+h1,h2{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,5.4vw,52px);max-width:15ch}
+h1 em{font-style:italic}
+.lede{margin:0;color:var(--mute);font-size:17px;max-width:46ch}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}}
+
+/* timeline */
+.tl{margin-top:clamp(36px,5vw,64px)}
+.tr,.tl-head,.axis{display:grid;grid-template-columns:40px minmax(0,240px) minmax(0,1fr);align-items:center;column-gap:12px}
+.tl-head{font-size:13px;color:var(--mute);padding-bottom:10px}
+.tl-head .c{position:relative;height:1.6em}
+.tl-head .c span{position:absolute;left:calc(4 / 115 * 100%);white-space:nowrap;color:var(--red)}
+.tr{min-height:48px;text-decoration:none;border-top:1px solid var(--line);transition:background .2s}
+.tr:last-child{border-bottom:1px solid var(--line)}
+.tn{font-family:var(--serif);font-size:22px;color:var(--mute);text-align:center}
+.tt{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;align-self:stretch}
+.track::before{content:"";position:absolute;inset-block:0;left:calc(4 / 115 * 100%);width:calc(110 / 115 * 100%);background:var(--wash)}
+.bar{position:absolute;top:50%;height:12px;margin-top:-6px;border-radius:6px;background:var(--red);
+ left:calc((var(--a) - 1835) / 115 * 100%);width:max(8px,calc((var(--b) - var(--a)) / 115 * 100%));opacity:calc(1 - (var(--k) - 1) * .1)}
+.yr{position:absolute;top:50%;transform:translateY(-50%);font-size:13px;color:var(--mute);white-space:nowrap;left:calc((var(--b) - 1835) / 115 * 100% + 10px)}
+.tr.l .yr{left:auto;right:calc(100% - (var(--a) - 1835) / 115 * 100% + 10px)}
+.tr:hover{background:var(--soft)}
+.tr:hover .tt{color:var(--red)}
+.axis{font-size:13px;color:var(--mute);padding-top:10px}
+.axis .c{position:relative;height:1.6em}
+.axis .c span{position:absolute;left:calc((var(--a) - 1835) / 115 * 100%);transform:translateX(-50%)}
+.tl-note{margin:14px 0 0;font-size:13px;color:var(--mute)}
+@media(max-width:600px){
+ .tr,.tl-head,.axis{grid-template-columns:26px minmax(0,128px) minmax(0,1fr);column-gap:8px}
+ .tt{font-size:14px}.yr{display:none}.axis .c span:nth-child(even){display:none}
+ .tl-head .c span{left:0}
+}
+
+/* entries */
+.list{padding-top:0}
+.e{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;grid-template-areas:"fig head" "fig body";
+ gap:28px clamp(32px,6vw,96px);padding-block:clamp(48px,7vw,104px);border-top:1px solid var(--line);align-items:start}
+.e:first-child{border-top:0}
+.e:nth-child(even){grid-template-columns:minmax(0,6fr) minmax(0,5fr);grid-template-areas:"head fig" "body fig"}
+.eh{grid-area:head;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;align-items:start}
+.n{font-family:var(--serif);font-size:clamp(72px,8vw,112px);line-height:.78;color:var(--red);padding-top:6px}
+h2{font-size:clamp(32px,3.6vw,46px)}
+.sub{margin:6px 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(20px,2vw,24px);color:var(--mute);line-height:1.2}
+.meta{margin:14px 0 0;font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}
+.meta [lang]{color:var(--ink);font-size:15px}
+.ef{grid-area:fig;margin:0}
+.zoom{display:block;width:100%;padding:0;border:0;background:var(--soft);border-radius:14px;overflow:hidden;cursor:zoom-in;box-shadow:0 0 0 1px var(--line)}
+.zoom img{width:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.zoom:hover img{transform:scale(1.02)}
+figcaption{margin-top:12px;font-size:13.5px;line-height:1.5;color:var(--mute);max-width:52ch}
+.eb{grid-area:body;max-width:64ch}
+.eb p{margin:0 0 1.05em}
+.eb strong{font-weight:600;color:var(--red)}
+.why{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.why h3{margin:0 0 10px;font:600 15px/1.3 var(--sans);color:var(--red)}
+.why p{margin:0;color:var(--ink)}
+@media(min-width:861px){.ef{position:sticky;top:104px}}
+@media(max-width:860px){.e,.e:nth-child(even){grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"head" "fig" "body";gap:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* footer */
+.foot{background:var(--ink);color:var(--bg)}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+.foot p{margin:0;max-width:56ch;font-size:15px;opacity:.75}
+.foot .big{font-family:var(--serif);font-size:clamp(30px,3.6vw,44px);line-height:1.05;opacity:1;margin-bottom:12px}
+.foot a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;border:1px solid color-mix(in srgb,var(--bg) 30%,transparent);text-decoration:none;font-size:14px}
+.foot a:hover{background:color-mix(in srgb,var(--bg) 10%,transparent)}
+
+/* lightbox */
+dialog{border:0;padding:0;background:none;max-width:min(1200px,94vw);max-height:92vh;color:#eee}
+dialog::backdrop{background:rgb(8 8 9/.88)}
+dialog img{max-height:80vh;width:auto;margin:auto;border-radius:10px}
+dialog p{margin:12px auto 0;font-size:14px;max-width:70ch;text-align:center;color:#bbb}
+dialog form{position:fixed;top:16px;right:16px}
+dialog button{width:44px;height:44px;border-radius:50%;border:0;background:rgb(255 255 255/.12);color:#fff;cursor:pointer;display:grid;place-items:center}
+dialog button:hover{background:rgb(255 255 255/.22)}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div>
+  <a class="brand" href="#top"><span class="seal" lang="zh-Hans" aria-hidden="true">国耻</span>Century of Humiliation</a>
+  <nav class="chips scroll" id="chips" aria-label="Events">
+   <a href="#first-opium-war" data-rank="1" data-year="1839">Opium War I</a>
+   <a href="#sino-japanese-war" data-rank="2" data-year="1894">Sino-Japanese</a>
+   <a href="#boxer-rebellion" data-rank="3" data-year="1899">Boxer Rebellion</a>
+   <a href="#wwii-nanjing" data-rank="4" data-year="1937">WWII · Nanjing</a>
+   <a href="#second-opium-war" data-rank="5" data-year="1856">Opium War II</a>
+   <a href="#twenty-one-demands" data-rank="6" data-year="1915">21 Demands</a>
+   <a href="#taiping-rebellion" data-rank="7" data-year="1850">Taiping</a>
+  </nav>
+  <div class="seg" role="group" aria-label="Order of events">
+   <button type="button" id="o-rank" aria-pressed="true">Ranked</button>
+   <button type="button" id="o-date" aria-pressed="false">By date</button>
+  </div>
+ </div>
+</header>
+
+<section class="hero band" id="top">
+ <div class="wrap">
+  <div class="intro">
+   <div>
+    <p class="kick"><span lang="zh-Hans">百年国耻</span><span>1839–1949</span></p>
+    <h1>The Century of Humiliation, <em>ranked</em></h1>
+   </div>
+   <p class="lede">Seven events, from the First Opium War to the Second World War, ordered by how deeply each one cut into China’s sovereignty, territory and sense of itself, and how much further foreign control it made possible.</p>
+  </div>
+
+  <div class="tl" aria-label="Timeline of the seven events">
+   <div class="tl-head" aria-hidden="true"><span></span><span>Event</span><span class="c"><span>Century of Humiliation, 1839–1949</span></span></div>
+   <div id="rows">
+    <a class="tr" href="#first-opium-war" data-rank="1" data-year="1839" style="--a:1839;--b:1842;--k:1"><span class="tn">1</span><span class="tt">First Opium War</span><span class="track"><span class="bar"></span><span class="yr">1839–42</span></span></a>
+    <a class="tr" href="#sino-japanese-war" data-rank="2" data-year="1894" style="--a:1894;--b:1895;--k:2"><span class="tn">2</span><span class="tt">First Sino-Japanese War</span><span class="track"><span class="bar"></span><span class="yr">1894–95</span></span></a>
+    <a class="tr" href="#boxer-rebellion" data-rank="3" data-year="1899" style="--a:1899;--b:1901;--k:3"><span class="tn">3</span><span class="tt">Boxer Rebellion</span><span class="track"><span class="bar"></span><span class="yr">1899–1901</span></span></a>
+    <a class="tr l" href="#wwii-nanjing" data-rank="4" data-year="1937" style="--a:1937;--b:1945;--k:4"><span class="tn">4</span><span class="tt">WWII and Nanjing</span><span class="track"><span class="bar"></span><span class="yr">1937–45</span></span></a>
+    <a class="tr" href="#second-opium-war" data-rank="5" data-year="1856" style="--a:1856;--b:1860;--k:5"><span class="tn">5</span><span class="tt">Second Opium War</span><span class="track"><span class="bar"></span><span class="yr">1856–60</span></span></a>
+    <a class="tr" href="#twenty-one-demands" data-rank="6" data-year="1915" style="--a:1915;--b:1919;--k:6"><span class="tn">6</span><span class="tt">Twenty-One Demands</span><span class="track"><span class="bar"></span><span class="yr">1915–19</span></span></a>
+    <a class="tr" href="#taiping-rebellion" data-rank="7" data-year="1850" style="--a:1850;--b:1864;--k:7"><span class="tn">7</span><span class="tt">Taiping Rebellion</span><span class="track"><span class="bar"></span><span class="yr">1850–64</span></span></a>
+   </div>
+   <div class="axis" aria-hidden="true"><span></span><span></span><span class="c">
+    <span style="--a:1840">1840</span><span style="--a:1860">1860</span><span style="--a:1880">1880</span><span style="--a:1900">1900</span><span style="--a:1920">1920</span><span style="--a:1940">1940</span>
+   </span></div>
+   <p class="tl-note" id="tl-note">Rows follow the ranking; each bar shows when the event took place.</p>
+  </div>
+ </div>
+</section>
+
+<main class="list band">
+ <div class="wrap" id="list">
+
+  <article class="e" id="first-opium-war" data-rank="1" data-year="1839">
+   <header class="eh"><span class="n" aria-label="Rank 1">1</span><div>
+    <h2>First Opium War</h2><p class="sub">Treaty of Nanjing</p>
+    <p class="meta"><span>1839–1842</span><span lang="zh-Hans">第一次鸦片战争</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/opium-1.jpg" width="750" height="959" alt="French caricature titled Commerce anglais: a British soldier stands over a chest marked opium in front of a Chinese official, with troops behind."></button>
+    <figcaption>“Commerce anglais,” a French caricature from La Caricature: a British soldier presses a chest of opium on a Chinese official.</figcaption></figure>
+   <div class="eb">
+    <p>Opium War 1 was the beginning of the Century of Humiliation for China. Before the War and the century began, China was very caught up in its own superiority and sovereignty. When Britain introduced Opium into China, it was a major turning point, as China was taken advantage of by a foreign power. The main cause of Opium War 1 was the desire of foreign powers like Britain to trade for goods from China like tea. However, at the time China mainly only accepted silver from foreign nations through trade. Therefore, Britain tried to exert control over the trade by introducing Opium to China, a drug that caused addiction among the Chinese people, ultimately forcing more trade and began the conflict that became the first opium war.</p>
+    <p>The war ended with the Treaty of Nanjing, in which China was forced to open up extra trading ports, pay reparations for war costs, limit their tariffs, and grant extraterritorial rights for foreigners, also ceasing Hong Kong to Britain. The treaty constituted great loss for China and was a violation of both territory and sovereignty. Before, China greatly limited their trade and losing Hong Kong to Britain constituted the loss of land to a foreign power. The war and the treaty of Nanjing was the first time China realized that a foreign power was more developed and stronger than them, and it opened up China to further invasion and exploitation.</p>
+    <div class="why"><h3>Why it ranks first</h3>
+    <p>We ranked the Opium War 1/Treaty of Nanjing first because it was the event that sparked realization in the Chinese that foreign powers were more developed and technologically advanced than they were. Signing an unequal treaty demonstrated that China was no longer able to dictate the conditions of its relationships with foreign countries. The war also set a precedent for foreign exploitation of China and opened the door for many of the other events on our list.</p></div>
+   </div>
+  </article>
+
+  <article class="e" id="sino-japanese-war" data-rank="2" data-year="1894">
+   <header class="eh"><span class="n" aria-label="Rank 2">2</span><div>
+    <h2>First Sino-Japanese War</h2><p class="sub">Treaty of Shimonoseki</p>
+    <p class="meta"><span>1894–1895</span><span lang="zh-Hans">甲午战争</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/sino-japanese.jpg" width="1280" height="698" loading="lazy" alt="Japanese woodblock triptych: Japanese soldiers in dark uniforms fire a cannon and charge past fallen Qing soldiers."></button>
+    <figcaption>Japanese woodblock triptych of Japanese troops overrunning Qing soldiers.</figcaption></figure>
+   <div class="eb">
+    <p>The First Sino-Japanese War marked a turning point with China's neighbor, Japan. China had never seen the other Asian countries around them as threats, especially Japan. Japan had been historically regarded as China’s “younger brother”. Japan’s military however defeated China and gained control over Taiwan and parts of Manchuria. This was a big part of China’s humiliation because of the damage to their believed superiority by a power that they didn’t consider a threat at all. China saw all the countries around them as less advanced.</p>
+    <div class="why"><h3>Why it ranks second</h3>
+    <p>We ranked the First Sino-Japanese War second because being defeated by a neighboring Asian country that China had historically viewed as inferior was particularly humiliating. The First Opium War displayed China’s weakness in the face of Western powers, but the First Sino-Japanese War demonstrated that China had also fallen to the wrath of its own neighbors. The defeat marked a reversal of the traditional power dynamic between the two countries and helped to contribute to further Japanese imperialism in China.</p></div>
+   </div>
+  </article>
+
+  <article class="e" id="boxer-rebellion" data-rank="3" data-year="1899">
+   <header class="eh"><span class="n" aria-label="Rank 3">3</span><div>
+    <h2>Boxer Rebellion</h2><p class="sub">The Eight-Nation Alliance in Beijing</p>
+    <p class="meta"><span>1899–1901</span><span lang="zh-Hans">义和团运动</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/boxer.jpg" width="512" height="390" loading="lazy" alt="Painting of soldiers in red coats and white helmets setting fire to an ornate palace, with smoke and flames filling the sky."></button>
+    <figcaption>Painting of foreign troops setting fire to a palace in Beijing.</figcaption></figure>
+   <div class="eb">
+    <p>The Boxer Rebellion was a large Anti Christian peasant uprising, which tried to get rid of foreign influence in China, supported partially by the Qing government. The rebellion also marked absolute dominance of the 8-nation army, especially when they burned the new Summer Palace, a symbol of endurance even against the struggles of the Qing dynasty. It also caused heavy financial penalties for China, in which China had to pay an indemnity of <strong>450 million taels</strong> of fine silver, $333 million at the time, with a 4% interest over 39 years, after the 8-nation army crushed the rebellion.</p>
+    <div class="why"><h3>Why it ranks third</h3>
+    <p>We ranked boxer third because an attempt by the Chinese people to reassert power and rid their country of foreign influence ultimately manifested into even greater foreign control. The occupation of Beijing showed how the Qing government was unable to defend even its own capital. Also, the financial penalties imposed on China continued to place burden onto the country for the following decades. Destruction of a very important site both historically and culturally.</p></div>
+   </div>
+  </article>
+
+  <article class="e" id="wwii-nanjing" data-rank="4" data-year="1937">
+   <header class="eh"><span class="n" aria-label="Rank 4">4</span><div>
+    <h2>World War II</h2><p class="sub">The Rape of Nanjing</p>
+    <p class="meta"><span>1937–1945</span><span lang="zh-Hans">南京大屠杀</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/nanjing.jpg" width="452" height="678" loading="lazy" alt="Black-and-white image of Chinese captives kneeling in a street, surrounded by armed Japanese soldiers."></button>
+    <figcaption>Chinese captives under armed Japanese guard.</figcaption></figure>
+   <div class="eb">
+    <p>World War 2 was also catastrophic for China, especially with the invasion of the country by Japan. The war crimes committed by Japan on China were unthinkable. China wasn’t able to stop the Japanese invasion of its capital city, Nanjing, where <strong>300,000</strong> Chinese civilians and unarmed soldiers were killed. Unit 731 was another part of the Japanese war crimes that used Chinese civilians for dangerous medical experimentation, killing thousands. The events that happened around WW2 amplified Chinese humiliation and showcased their lack of defense against foreign powers. These events still affect the Chinese-Japanese relationship today.</p>
+    <div class="why"><h3>Why it ranks fourth</h3>
+    <p>Chinese humiliation also extended beyond the loss of simply political sovereignty and territory to the humiliation and mistreatment of the Chinese people themselves. China was unable to protect its own citizens from Japanese occupation, further demonstrating its vulnerability to foreign powers. Even though the war had especially devastating consequences for all countries involved, we ranked the previous events higher because they helped to create the conditions that made extended further foreign invasion and exploitation possible in the first place.</p></div>
+   </div>
+  </article>
+
+  <article class="e" id="second-opium-war" data-rank="5" data-year="1856">
+   <header class="eh"><span class="n" aria-label="Rank 5">5</span><div>
+    <h2>Second Opium War</h2><p class="sub">The Old Summer Palace</p>
+    <p class="meta"><span>1856–1860</span><span lang="zh-Hans">第二次鸦片战争</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/opium-2.jpg" width="1600" height="901" loading="lazy" alt="Painting of British soldiers in white helmets firing pistols and bayonets into a crowd of Qing soldiers carrying shields and banners."></button>
+    <figcaption>Painting of British troops clashing with Qing soldiers.</figcaption></figure>
+   <div class="eb">
+    <p>The 2nd opium war was marked by the forced legalization of opium trade in China in 1858, which worsened an already widespread addiction problem, further undermining the sovereignty of China and its power. In 1860, British and French forces looted the Old Summer Palace in Beijing, subsequently burned by British troops. This marked humiliation for the Chinese because of the destruction of a culturally and historically significant temple by Western powers, symbolizing their dominance.</p>
+    <div class="why"><h3>Why it ranks fifth</h3>
+    <p>We ranked the Second Opium War fifth because it underlined the little progress China had made in defending itself against Western powers since the First Opium War. The destruction of the Old Summer Palace was especially humiliating for China because it represented a complete disregard of respect for Chinese culture and history. However, we ultimately ranked the Second Opium War below the First Opium War because it wasn’t so starkly an imposition of foreign power into China but an extension of it.</p></div>
+   </div>
+  </article>
+
+  <article class="e" id="twenty-one-demands" data-rank="6" data-year="1915">
+   <header class="eh"><span class="n" aria-label="Rank 6">6</span><div>
+    <h2>The Twenty-One Demands</h2><p class="sub">Treaty of Versailles and the May Fourth Movement</p>
+    <p class="meta"><span>1915–1919</span><span lang="zh-Hans">二十一条 · 五四运动</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/twenty-one.jpg" width="500" height="273" loading="lazy" alt="Political cartoon: a figure labelled China in a long robe faces a Japanese soldier holding a paper marked Demands, with warships in the harbour behind."></button>
+    <figcaption>Political cartoon of Japan presenting its demands to China.</figcaption></figure>
+   <div class="eb">
+    <p>In 1915, Japan presented China with the Twenty-One Demands, which China was pressured into accepting, extending Japanese power. Japan exerted its influence especially on Manchuria. The Treaty of Versailles, which China didn’t agree to, transferred German concessions in Shandong province to Japan, instead of returning them to China, even though China joined the Allies during WW1.</p>
+    <p>The May 4th Movement in 1919 was sparked by the Treaty of Versailles. Thousands of students gathered in Tiananmen square to protest the treaty, starting a broader push across China for modernization, nationalism and cultural reform, ultimately inspiring the growth of the Communist Party of China led by Mao ZeDong. Later, this would fuel the CCP to continue emphasizing the rejection of foreign power and imperialism in China.</p>
+    <div class="why"><h3>Why it ranks sixth</h3>
+    <p>Japan took advantage of China in its weakest state, in which it was controlled by many foreign powers. The Treaty of Versailles brought unfair terms for China, while the other foreign countries took advantage of their weakness as well. Thus, China continued to be mistreated despite siding with the victorious Allies, and their interests were not treated as equal to those of other nations. With that being said, the May Fourth Movement also gave way to a shift in the Chinese response to humiliation, as it called for political change and nationalism.</p></div>
+   </div>
+  </article>
+
+  <article class="e" id="taiping-rebellion" data-rank="7" data-year="1850">
+   <header class="eh"><span class="n" aria-label="Rank 7">7</span><div>
+    <h2>Taiping Rebellion</h2><p class="sub">The Taiping Heavenly Kingdom</p>
+    <p class="meta"><span>1850–1864</span><span lang="zh-Hans">太平天国运动</span></p></div></header>
+   <figure class="ef"><button type="button" class="zoom" aria-label="Enlarge image"><img src="img/taiping.jpg" width="1255" height="691" loading="lazy" alt="Panoramic Qing-era painting of armies with banners storming a walled city among green hills."></button>
+    <figcaption>Qing-era painting of a battle at a walled city during the Taiping Rebellion.</figcaption></figure>
+   <div class="eb">
+    <p>The Taiping Rebellion was a large civil war within China, weakening the Qing dynasty as it was in power. It was led by Hong Xiuquan who sought to overthrow the Manchu-run Qing dynasty, which they believed was corrupt and foreign. He believed himself to be the younger brother of Jesus Christ and sought to establish the Taiping Heavenly Kingdom in China. He took advantage of a time in which China had widespread poverty and social inequality from the aftermath of the Opium Wars and took the city of Nanjing. The rebellion caused <strong>25 million</strong> Chinese deaths, which is more than the civil war and WW2 combined, adding to the internal divide within China.</p>
+    <div class="why"><h3>Why it ranks seventh</h3>
+    <p>Unlike the other events on our list, the Taiping rebellion was primarily an internal conflict, not a direct violation of Chinese sovereignty by a foreign power. The rebellion severely weakened the Qing government, and it also exhausted many of the resources that could have been put towards defending China against foreign control. In this sense, the significance of the Taiping Rebellion to the Century of Humiliation comes largely from how it made China more vulnerable to exploitation and represented a lack of harmony within.</p></div>
+   </div>
+  </article>
+
+ </div>
+</main>
+
+<footer class="foot band">
+ <div class="wrap">
+  <div>
+   <p class="big">Seven events, one century.</p>
+   <p>A ranked listicle on China’s Century of Humiliation, 1839–1949. Text and images from the original document.</p>
+  </div>
+  <a href="#top">Back to top</a>
+ </div>
+</footer>
+
+<dialog id="lb" aria-label="Image viewer">
+ <form method="dialog"><button aria-label="Close"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></form>
+ <img id="lbi" alt="">
+ <p id="lbc"></p>
+</dialog>
+
+<script>
+{
+const rows=document.getElementById('rows'),list=document.getElementById('list'),chips=document.getElementById('chips');
+const bR=document.getElementById('o-rank'),bD=document.getElementById('o-date'),note=document.getElementById('tl-note');
+const sortBy=k=>{
+ for(const box of [rows,list,chips])[...box.children].sort((x,y)=>x.dataset[k]-y.dataset[k]).forEach(n=>box.append(n));
+ bR.setAttribute('aria-pressed',k==='rank');bD.setAttribute('aria-pressed',k==='year');
+ note.textContent=k==='rank'?'Rows follow the ranking; each bar shows when the event took place.':'Rows follow the date; the numbers keep each event’s rank.';
+ try{localStorage.setItem('coh-order',k)}catch(e){}
+};
+bR.addEventListener('click',()=>sortBy('rank'));
+bD.addEventListener('click',()=>sortBy('year'));
+let saved=null;try{saved=localStorage.getItem('coh-order')}catch(e){}
+if(saved==='year')sortBy('year');
+
+const links=[...chips.querySelectorAll('a')];
+const spy=new IntersectionObserver(es=>{for(const x of es)if(x.isIntersecting){
+ for(const a of links){const on=a.getAttribute('href')==='#'+x.target.id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}
+}},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.e').forEach(e=>spy.observe(e));
+
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('.zoom');if(!b||!lb.showModal)return;
+ const im=b.querySelector('img');lbi.src=im.src;lbi.alt=im.alt;lbc.textContent=b.parentElement.querySelector('figcaption').textContent;lb.showModal();
+});
+lb.addEventListener('click',ev=>{if(ev.target===lb||ev.target===lbi)lb.close()});
+}
+</script>
+</body>
+</html>
